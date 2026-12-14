@@ -2,9 +2,10 @@ pipeline {
     agent any
 
     environment {
-        REGISTRY = "localhost:5000"
-        IMAGE_NAME = "abh-app"
-    }
+    REGISTRY = "localhost:5000"
+    IMAGE_NAME = "abh-app"
+    PATH = "C:/Users/ashis/AppData/Local/Programs/DockerDesktop/resources/bin;${env.PATH}"
+}
 
     stages {
         stage('1. Checkout Code') {
